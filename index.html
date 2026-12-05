@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Henk Nicolai</title>
+<meta name="description" content="Henk Nicolai — films, nautische software en vrijwilligerswerk.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1f1d1a;
+    --muted: #6b665e;
+    --line: #e4e0d8;
+    --paper: #fdfcf9;
+    --accent: #7a5c3e;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "EB Garamond", Georgia, serif;
+    font-size: 20px;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 28px; }
+  header { padding: 96px 0 56px; border-bottom: 1px solid var(--line); }
+  h1 {
+    font-weight: 400;
+    font-size: clamp(44px, 8vw, 72px);
+    letter-spacing: -0.01em;
+    margin: 0 0 12px;
+    line-height: 1.05;
+  }
+  .tagline { color: var(--muted); font-style: italic; margin: 0; font-size: 22px; }
+  nav { margin-top: 36px; font-family: Inter, system-ui, sans-serif; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; }
+  nav a { color: var(--ink); text-decoration: none; margin-right: 28px; border-bottom: 1px solid transparent; padding-bottom: 2px; }
+  nav a:hover { border-color: var(--accent); }
+  section { padding: 64px 0; border-bottom: 1px solid var(--line); }
+  h2 {
+    font-family: Inter, system-ui, sans-serif;
+    font-weight: 500;
+    font-size: 13px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 32px;
+  }
+  .item { margin-bottom: 36px; }
+  .item:last-child { margin-bottom: 0; }
+  h3 { font-weight: 500; font-size: 26px; margin: 0 0 4px; line-height: 1.25; }
+  .meta { font-family: Inter, system-ui, sans-serif; font-size: 13px; color: var(--muted); margin: 0 0 8px; letter-spacing: 0.02em; }
+  p { margin: 0; }
+  a { color: var(--accent); }
+  .item a.link { font-family: Inter, system-ui, sans-serif; font-size: 14px; text-decoration: none; display: inline-block; margin-top: 8px; }
+  .item a.link:hover { text-decoration: underline; }
+  footer { padding: 48px 0 72px; color: var(--muted); font-family: Inter, system-ui, sans-serif; font-size: 13px; }
+  @media (max-width: 560px) {
+    body { font-size: 18px; }
+    header { padding: 64px 0 40px; }
+    section { padding: 48px 0; }
+    nav a { display: inline-block; margin: 0 20px 10px 0; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Henk Nicolai</h1>
+      <p class="tagline">Films, nautische software en vrijwilligerswerk</p>
+      <nav>
+        <a href="#films">Films</a>
+        <a href="#software">Nautische software</a>
+        <a href="#vrijwilligerswerk">Vrijwilligerswerk</a>
+      </nav>
+    </header>
+
+    <section id="films">
+      <h2>Films</h2>
+
+      <div class="item">
+        <h3>HALFVOL / HALFLEGE</h3>
+        <p class="meta">Korte film · Nederlandstalig</p>
+        <p>Een korte film over vijf mensen van in de zeventig en tachtig, rond een tuinschuur. Met eigen scenario, draaiboek en muziekplan.</p>
+      </div>
+
+      <div class="item">
+        <h3>Brommer op zee</h3>
+        <p class="meta">Animatiefilm · in voorbereiding</p>
+        <p>Een animatiefilm naar het verhaal <em>Brommer op zee</em> van Maarten Biesheuvel.</p>
+      </div>
+
+      <div class="item">
+        <h3>Filmclub IJmond</h3>
+        <p class="meta">Lid · beheer website</p>
+        <p>Voor de amateurfilmclub houd ik de website bij, met films, video's en de agenda.</p>
+        <a class="link" href="https://www.filmclubijmond.com" target="_blank" rel="noopener">filmclubijmond.com →</a>
+      </div>
+    </section>
+
+    <section id="software">
+      <h2>Nautische software</h2>
+
+      <div class="item">
+        <h3>Waypointsgps</h3>
+        <p class="meta">wpgps.com</p>
+        <p>Vaarkaarten, GPX-bestanden en hulpmiddelen voor navigatie op het water. Een deel van de kaarten maak ik zelf.</p>
+        <a class="link" href="https://www.wpgps.com" target="_blank" rel="noopener">wpgps.com →</a>
+      </div>
+
+      <div class="item">
+        <h3>VaarKaart</h3>
+        <p class="meta">Web-app voor tablet</p>
+        <p>Een navigatie-app voor de Nederlandse wateren die in de browser draait, ook offline, met eigen kaarten en routes.</p>
+        <a class="link" href="https://henicolai.github.io/vaarkaart/" target="_blank" rel="noopener">VaarKaart openen →</a>
+      </div>
+
+      <div class="item">
+        <h3>Vaarwijzer Amsterdam</h3>
+        <p class="meta">Gids voor de grachten</p>
+        <p>Een interactieve kaart van de Amsterdamse grachten met vaarregels, bruggen, routes om te downloaden en plekken om aan te leggen.</p>
+        <a class="link" href="https://www.vaarwijzeramsterdam.nl" target="_blank" rel="noopener">vaarwijzeramsterdam.nl →</a>
+      </div>
+    </section>
+
+    <section id="vrijwilligerswerk">
+      <h2>Vrijwilligerswerk</h2>
+
+      <div class="item">
+        <h3>Spaarneveer Haarlem</h3>
+        <p class="meta">Schipper · beheer website</p>
+        <p>Ik vaar als vrijwillige schipper op de gratis pont over het Spaarne tussen Schalkwijk en Zuidwest, en beheer de website en het schippersrooster.</p>
+        <a class="link" href="https://www.spaarneveer.nl" target="_blank" rel="noopener">spaarneveer.nl →</a>
+      </div>
+
+      <div class="item">
+        <h3>Lezing over AI</h3>
+        <p class="meta">Voor amateurfilmers</p>
+        <p>Een lezing over kunstmatige intelligentie en wat die kan betekenen voor een amateurfilmclub.</p>
+      </div>
+    </section>
+
+    <footer>
+      © Henk Nicolai
+    </footer>
+  </div>
+</body>
+</html>
