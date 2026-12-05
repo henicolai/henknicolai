@@ -105,6 +105,8 @@
   .feature-box .btn.primary { background: #2fb3a6; color: #0f2233; }
 
   .drone-imgs { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .video { position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #111; box-shadow: 0 14px 34px rgba(31,29,26,.14); }
+  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .drone-imgs img { border-radius: 10px; box-shadow: 0 14px 34px rgba(31,29,26,.14); }
 
   footer { padding: 72px 0; border-top: 1px solid var(--line); }
@@ -345,8 +347,11 @@
         </div>
       </div>
       <div class="drone-imgs">
+        <div class="video" style="grid-column:1/-1">
+          <iframe src="https://player.vimeo.com/video/906422390?h=6eac879454&amp;title=0&amp;byline=0&amp;portrait=0&amp;dnt=1" title="Dronecharter: dak- en zonnepaneleninspectie" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <p class="shot-cap" style="grid-column:1/-1;margin-top:-6px">Dak- en zonnepaneleninspectie met de drone.</p>
         <img src="img/drone.svg" alt="Illustratie: drone boven een huis met zonnepanelen" style="grid-column:1/-1">
-        <img src="img/drone-beeld.svg" alt="Illustratie: camerabeeld van de drone met een kapotte dakpan" style="grid-column:1/-1">
       </div>
     </div>
   </div>
