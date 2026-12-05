@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Henk Nicolai — nautische software, apps en dronecharter</title>
+<title>Henk Nicolai — nautische software, apps, dronecharter en oude foto's tot leven</title>
 <meta name="description" content="Producten van Henk Nicolai: VaarKaart en vaarkaarten, Vaarwijzer Amsterdam, Fietsteller, Schaatsrondjes en Dronecharter.">
 <link rel="icon" href="img/vaarkaart-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -107,6 +107,9 @@
   .drone-imgs { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
   .video { position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #111; box-shadow: 0 14px 34px rgba(31,29,26,.14); }
   .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .vids { display: grid; grid-template-columns: 1fr 1.778fr 1.327fr; gap: 18px; align-items: end; }
+  .vids figure { margin: 0; }
+  .vids video { width: 100%; display: block; border-radius: 8px; background: #222; box-shadow: 0 12px 28px rgba(31,29,26,.18); }
   .drone-imgs img { border-radius: 10px; box-shadow: 0 14px 34px rgba(31,29,26,.14); }
 
   footer { padding: 72px 0; border-top: 1px solid var(--line); }
@@ -124,6 +127,7 @@
     .feature-box { padding: 32px 22px; }
     .feature-box .shots { grid-template-columns: 1fr; }
     .gallery { grid-template-columns: 1fr 1fr; }
+    .vids { grid-template-columns: 1fr; }
     .gallery img:first-child { grid-column: 1 / -1; }
     .collage { margin-bottom: 40px; }
     footer .cols { grid-template-columns: 1fr; }
@@ -148,6 +152,7 @@
       <a href="#fietsteller">Fietsteller</a>
       <a href="#schaatsrondjes">Schaatsrondjes</a>
       <a href="#dronecharter">Dronecharter</a>
+      <a href="#toeninbeeld">Toen in beeld</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -158,13 +163,14 @@
     <div>
       <p class="eyebrow">Producten</p>
       <h1>Software en diensten voor op het water, de weg en het ijs</h1>
-      <p class="lead">De navigatie-app VaarKaart en vaarkaarten voor de watersporter, een vaargids voor Amsterdam, handige apps voor fietsers en schaatsers, en een drone voor wie zijn dak van bovenaf wil bekijken.</p>
+      <p class="lead">De navigatie-app VaarKaart en vaarkaarten voor de watersporter, een vaargids voor Amsterdam, handige apps voor fietsers en schaatsers, een drone voor wie zijn dak van bovenaf wil bekijken, en oude foto's die weer tot leven komen.</p>
       <div class="chips">
         <a class="chip" href="#software">⚓ VaarKaart &amp; vaarkaarten</a>
         <a class="chip" href="#vaarwijzer">📘 Vaarwijzer Amsterdam</a>
         <a class="chip" href="#fietsteller">🚲 Fietsteller</a>
         <a class="chip" href="#schaatsrondjes">⛸️ Schaatsrondjes</a>
         <a class="chip" href="#dronecharter">🚁 Dronecharter</a>
+        <a class="chip" href="#toeninbeeld">🎞️ Oude foto's tot leven</a>
       </div>
     </div>
     <div class="collage">
@@ -353,6 +359,50 @@
         <p class="shot-cap" style="grid-column:1/-1;margin-top:-6px">Dak- en zonnepaneleninspectie met de drone.</p>
         <img src="img/drone.svg" alt="Illustratie: drone boven een huis met zonnepanelen" style="grid-column:1/-1">
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 TOEN IN BEELD -->
+<section class="product alt" id="toeninbeeld">
+  <div class="wrap">
+    <p class="num">06 · AI-fotoatelier</p>
+    <h2>Toen in beeld: breng oude foto's tot leven</h2>
+    <p class="intro">Van een dierbare foto uit het familiealbum tot een korte video waarin iemand weer even glimlacht, opzij kijkt of beweegt. Vervaagde foto's frissen we op, beschadigingen herstellen we en zwart-wit kan in kleur.</p>
+    <div class="vids">
+      <figure>
+        <video src="video/gerrit.mp4" poster="video/gerrit-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+        <figcaption class="shot-cap">Een familiemoment buiten</figcaption>
+      </figure>
+      <figure>
+        <video src="video/familie.mp4" poster="video/familie-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+        <figcaption class="shot-cap">Picknick met de fiets</figcaption>
+      </figure>
+      <figure>
+        <video src="video/pake-hendrik.mp4" poster="video/pake-hendrik-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+        <figcaption class="shot-cap">Pake Hendrik in dienst (1908)</figcaption>
+      </figure>
+    </div>
+    <div class="cards" style="grid-template-columns:repeat(2,1fr);margin-top:48px">
+      <div class="card">
+        <h3>Een foto opknappen</h3>
+        <p>Een vervaagde foto opfrissen, kleine beschadigingen herstellen of een zwart-witfoto kleur geven. Ook een nieuwe AI-afbeelding is mogelijk.</p>
+        <p class="price" style="margin-top:12px">€ 1,50</p>
+      </div>
+      <div class="card">
+        <h3>Een foto laten bewegen</h3>
+        <p>Een stilstaand portret wordt een korte video: een zachte glimlach, een blik opzij of een lichte beweging van het hoofd.</p>
+        <p class="price" style="margin-top:12px">€ 2,50</p>
+      </div>
+    </div>
+    <h4 style="margin-top:40px">Zo werkt het</h4>
+    <ul class="list">
+      <li><strong>1 · Kies</strong> · een opgeknapte foto of een foto die beweegt.</li>
+      <li><strong>2 · Vertel wat je wilt</strong> · stuur eventueel de foto mee en zeg wat er mag veranderen.</li>
+      <li><strong>3 · Laat je e-mailadres achter</strong> · je hoort per e-mail over je aanvraag. Bij het versturen betaal je nog niets.</li>
+    </ul>
+    <div class="btns">
+      <a class="btn primary" href="https://toen-in-beeld.charmingsunbird4.chatgpt.site/" target="_blank" rel="noopener">Doe een aanvraag</a>
     </div>
   </div>
 </section>
