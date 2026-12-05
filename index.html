@@ -111,6 +111,16 @@
   .vids { display: grid; grid-template-columns: 1fr 1.778fr 1.327fr; gap: 18px; align-items: end; }
   .vids figure { margin: 0; }
   .vids video { width: 100%; display: block; border-radius: 8px; background: #222; box-shadow: 0 12px 28px rgba(31,29,26,.18); }
+  .signup { margin-top: 36px; padding-top: 28px; border-top: 1px solid #23415a; }
+  .signup h4 { color: #fff; font-size: 17px; margin-bottom: 6px; }
+  .signup p { font-family: var(--sans); font-size: 14px; color: #b9cbd8; margin: 0 0 14px; }
+  .signup-row { display: flex; gap: 10px; flex-wrap: wrap; }
+  .signup input { font-family: var(--sans); font-size: 15px; padding: 12px 14px; border-radius: 8px; border: 1px solid #3a5873; background: #142c40; color: #fff; flex: 1 1 200px; min-width: 0; }
+  .signup input::placeholder { color: #8fa8ba; }
+  .signup input:focus { outline: 2px solid #2fb3a6; outline-offset: 1px; }
+  .signup .btn { border: 0; cursor: pointer; }
+  .signup .signup-msg { margin: 12px 0 0; min-height: 20px; color: #2fb3a6; }
+  .signup .signup-msg.err { color: #ffb4a8; }
   .drone-imgs img { border-radius: 10px; box-shadow: 0 14px 34px rgba(31,29,26,.14); }
 
   footer { padding: 72px 0; border-top: 1px solid var(--line); }
@@ -219,9 +229,18 @@
       </div>
       <div class="btns" style="margin-top:32px">
         <span class="btn primary disabled" aria-disabled="true">Nieuwe versie: voorjaar 2027</span>
-        <a class="btn primary" href="https://docs.google.com/forms/d/e/1FAIpQLScbxezwqlHbUDQTIl0ThbNRc0MjpR75nDsbTs-WbRayKyhGoQ/viewform" target="_blank" rel="noopener">Schrijf je in voor de nieuwe versie</a>
         <a class="btn ghost" href="https://henicolai.github.io/vaarkaart/handleiding.html" target="_blank" rel="noopener">Lees de handleiding</a>
       </div>
+      <form class="signup" id="signup" novalidate>
+        <h4>Schrijf je in voor de nieuwe versie</h4>
+        <p>Laat je naam en e-mailadres achter, dan krijg je bericht zodra VaarKaart in het voorjaar klaar is.</p>
+        <div class="signup-row">
+          <input type="text" name="naam" placeholder="Naam" autocomplete="name" aria-label="Naam">
+          <input type="email" name="email" placeholder="E-mailadres" autocomplete="email" aria-label="E-mailadres" required>
+          <button type="submit" class="btn primary">Inschrijven</button>
+        </div>
+        <p class="signup-msg" id="signup-msg" role="status"></p>
+      </form>
     </div>
 
     <h3 style="margin-top:72px;font-size:34px;font-weight:400">Kaarten</h3>
@@ -431,5 +450,25 @@
   </div>
 </footer>
 
+<script>
+(function(){
+  var f=document.getElementById('signup'), m=document.getElementById('signup-msg');
+  if(!f) return;
+  var URL='https://docs.google.com/forms/d/e/1FAIpQLScbxezwqlHbUDQTIl0ThbNRc0MjpR75nDsbTs-WbRayKyhGoQ/formResponse';
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var naam=f.naam.value.trim(), email=f.email.value.trim();
+    m.className='signup-msg';
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ m.className='signup-msg err'; m.textContent='Vul een geldig e-mailadres in.'; f.email.focus(); return; }
+    var d=new FormData(); d.append('entry.343708354', naam); d.append('entry.677713717', email);
+    var b=f.querySelector('button'); b.disabled=true; m.textContent='Bezig met inschrijven…';
+    fetch(URL,{method:'POST',mode:'no-cors',body:d}).then(function(){
+      f.reset(); m.textContent='Bedankt! Je krijgt bericht zodra de nieuwe versie van VaarKaart klaar is.';
+    }).catch(function(){
+      m.className='signup-msg err'; m.textContent='Inschrijven lukte niet. Probeer het later opnieuw of mail naar info@wpgps.com.';
+    }).finally(function(){ b.disabled=false; });
+  });
+})();
+</script>
 </body>
 </html>
