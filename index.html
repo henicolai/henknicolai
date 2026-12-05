@@ -103,6 +103,7 @@
   .feature-box .btn.ghost { border-color: #e9f0f5; color: #e9f0f5; }
   .feature-box .btn.ghost:hover { background: #e9f0f5; color: #0f2233; }
   .feature-box .btn.primary { background: #2fb3a6; color: #0f2233; }
+  .btn.disabled, .feature-box .btn.disabled { background: #3a4d5c; color: #c5d4df; cursor: default; }
 
   .drone-imgs { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
   .video { position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #111; box-shadow: 0 14px 34px rgba(31,29,26,.14); }
@@ -190,7 +191,7 @@
 
     <div class="feature-box" style="margin-top:8px">
       <h3>VaarKaart <span class="badge">Nieuw</span></h3>
-      <p class="lead2" style="color:#2fb3a6;font-family:var(--sans);font-size:15px;margin-bottom:12px">De opvolger van WaypointsGPS</p>
+      <p class="lead2" style="color:#2fb3a6;font-family:var(--sans);font-size:15px;margin-bottom:12px">De opvolger van WaypointsGPS · nieuwe versie beschikbaar in het voorjaar</p>
       <p class="lead2">Een complete navigatie-app voor de pleziervaart die gewoon in de browser draait, op tablet, telefoon of laptop. Installeer hem op je beginscherm en hij werkt ook zonder internet. Met echte zeekaarten, getij, wind, AIS en een routeplanner die zelf de weg over het water zoekt.</p>
       <div class="shots">
         <figure style="margin:0">
@@ -217,7 +218,7 @@
         <div><strong>⚠️ Stremmingen</strong>Direct naar de actuele scheepvaartberichten rond je positie.</div>
       </div>
       <div class="btns" style="margin-top:32px">
-        <a class="btn primary" href="https://henicolai.github.io/vaarkaart/" target="_blank" rel="noopener">Open VaarKaart</a>
+        <span class="btn primary disabled" aria-disabled="true">Nieuwe versie: voorjaar 2027</span>
         <a class="btn ghost" href="https://henicolai.github.io/vaarkaart/handleiding.html" target="_blank" rel="noopener">Lees de handleiding</a>
       </div>
     </div>
